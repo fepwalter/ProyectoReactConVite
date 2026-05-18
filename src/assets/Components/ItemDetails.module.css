@@ -1,0 +1,19 @@
+.imgContainer {
+    display: block;
+    justify-self: center;
+
+}
+
+@media screen and (max-width: 768px) {
+    .imgContainer {
+        max-width: 240px;
+    }
+    
+}
+
+@media screen and (max-width: 460px) {
+    .imgContainer {
+        max-width: 150px;
+    }
+    
+}

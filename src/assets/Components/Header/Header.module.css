@@ -1,0 +1,18 @@
+.HeaderStyle {
+    background-color: #f0f0f0;
+    top: 0;
+    position: fixed;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.divContainer {
+    display: flex;
+}
+
+.logoContainer {
+    display: flex;
+    align-items: center;
+}

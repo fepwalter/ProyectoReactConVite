@@ -1,0 +1,19 @@
+.footerStyle{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.cardStyle {
+    display: flex;
+    flex-direction: row;
+}
+
+@media screen and (max-width: 480px) {
+    .footerStyle{
+        flex-direction: column;
+    }
+    .cardStyle {
+        flex-direction: column;
+    }
+}

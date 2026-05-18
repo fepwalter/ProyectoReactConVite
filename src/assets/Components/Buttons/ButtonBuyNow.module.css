@@ -1,0 +1,24 @@
+.buyNowBtn {
+  background: #111;          /* fondo negro elegante */
+  color: #fff;               /* texto blanco */
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 30px;        /* esquinas suaves */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;       /* espaciado en letras */
+  text-transform: uppercase; /* estilo más impactante */
+  margin: 20px;
+}
+
+.buyNowBtn:hover {
+  background: transparent;   /* se vuelve fondo transparente */
+  color: #111;               /* texto negro */
+  border-color: #111;        /* mantiene borde */
+  transform: translateY(-2px); /* efecto de elevación */
+}
+
+.buyNowBtn:active {
+  transform: translateY(0);  /* vuelve al lugar al hacer clic */
+}

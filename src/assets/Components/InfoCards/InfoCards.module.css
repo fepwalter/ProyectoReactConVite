@@ -1,0 +1,56 @@
+.mainStyle{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    max-width: 200px;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center
+}
+.imgStyle{
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 8px 0;
+  color: #333;
+}
+
+.description {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+@media screen and (max-width: 460px) {
+  .mainStyle{
+    max-width: 100px;
+  }
+
+  .imgStyle{
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      margin-bottom: 12px;
+  }
+
+  .title {
+    font-size: 0.7rem;
+    font-weight: bold;
+    margin: 4px 0;
+    color: #333;
+  }
+
+  .description {
+    font-size: 0.5rem;
+    color: #555;
+  }
+    
+}

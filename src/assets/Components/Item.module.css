@@ -1,0 +1,25 @@
+.itemCard {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 16px;
+    max-width: 250px;
+}
+
+.imgStyle{
+    width: 100%;
+    height: auto;
+}
+
+.title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 8px 0;
+  color: #333;
+  text-align: center;
+}
+
+.spanStyle {
+    font-size: 1.2rem;
+    color: #1a9724;
+}

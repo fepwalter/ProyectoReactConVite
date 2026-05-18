@@ -1,0 +1,23 @@
+.addToCartBtn {
+  background: linear-gradient(135deg, #ff7e5f, #feb47b); /* degradado cálido */
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 30px; /* bordes redondeados tipo pill */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  margin: 20px;
+}
+
+.addToCartBtn:hover {
+  background: linear-gradient(135deg, #feb47b, #ff7e5f); /* invierte el degradado */
+  transform: scale(1.05); /* efecto de zoom */
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+.addToCartBtn:active {
+  transform: scale(0.95); /* efecto de “clic” */
+}
