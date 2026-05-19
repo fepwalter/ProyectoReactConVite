@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "name": "Carlos Pacheco",
+    "title": "Desarrollador Frontend",
+    "description": "Especialista en React y JavaScript con 5 años de experiencia",
+    "img": "/IMG/Pacheco(1).jpg"
+  },
+  {
+    "id": 2,
+    "name": "Lautaro Pomposielo",
+    "title": "Diseñadora UX/UI",
+    "description": "Experta en diseño de interfaces modernas y experiencia de usuario",
+    "img": "/IMG/Lautaro.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Federico Pacheco",
+    "title": "Desarrollador Backend",
+    "description": "Especialista en Node.js, Express y bases de datos NoSQL",
+    "img": "/IMG/Pacheco(2).jpg"
+  }
+]

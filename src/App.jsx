@@ -1,9 +1,9 @@
 import { Routes, Route } from 'react-router-dom'
-import ItemListContainer from './assets/Components/ItemListContainer'
-import Layout from './assets/Components/Layout/Layout'
-import StartPage from './assets/Components/Home/StartPage'
-import ItemDetails from './assets/Components/ItemDetails'
-import Cart from './assets/Components/Cart/Cart'
+import Layout from './Components/Layout/Layout.jsx';
+import StartPage from './Components/Home/StartPage.jsx';
+import ItemListContainer from './Components/ItemListContainer.jsx';
+import ItemDetails from './Components/ItemDetails.jsx';
+import Cart from './Components/Cart/Cart.jsx';
 
 function App() {
   return (
